@@ -1,0 +1,20 @@
+Act as a beginner-level data science student (fresher). Build a simple machine learning project.
+
+Domain: Healthcare
+Use case: Breast Cancer Classification. Build an ML model using historical data to classify a tumour as Benign or Malignant.
+
+Follow this ML architecture, with a separate section for each step:
+1. Data Ingestion: load the historical breast cancer dataset
+2. Data Preparation: check missing values and duplicates, clean the data
+3. Feature Engineering: split into train and test sets, scale the features
+4. Model Training: train one simple model (Logistic Regression)
+5. Model Evaluation: show accuracy, confusion matrix and classification report
+
+Requirements:
+- Write the code in Python for Google Colab
+- Keep the code simple, short and easy to understand, with a short comment on every step
+- Use only common libraries (pandas, scikit-learn, matplotlib, seaborn)
+- At the end, save the processed data and predictions (Actual, Predicted, Malignant_Probability, Correct) as a CSV file or a Google Sheet, so it can be used in Power BI
+- Explain how to connect that file to Power BI
+- Suggest 5 simple Power BI charts (with chart name, chart type and which columns to drag and drop) to display the visual output as a dashboard
+- Do not use DAX or complex formulas, only drag and drop
